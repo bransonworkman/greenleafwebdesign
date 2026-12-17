@@ -56,7 +56,9 @@ Collection: Greenleaf.
 
 ## Type
 
-Fraunces for headings (optical size around 72, weight 560, tracking -2%). Outfit for everything else (17 / 27 on desktop, 16 / 26 under 720px).
+Outfit for headings and text. Headlines are weight 700 with tight tracking. The homepage hero is a split: green panel for the type, Tacoma photo beside it, nothing overlapping the nav.
+
+The frames already in this file are from the first layout. The HTML in the repo is the current design.
 
 ## Components
 

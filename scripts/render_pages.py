@@ -29,7 +29,7 @@ def head(title, description):
 <link rel="icon" href="/images/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,640&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/styles.css">
 </head>
 <body>
@@ -191,127 +191,105 @@ def home():
 {"@context":"https://schema.org","@type":"LocalBusiness","name":"Greenleaf Pest Control","telephone":"+1-623-399-9970","url":"https://www.greenleafpc.com/","foundingDate":"2003","address":{"@type":"PostalAddress","streetAddress":"31 W Lone Cactus Rd #5","addressLocality":"Phoenix","addressRegion":"AZ","postalCode":"85027","addressCountry":"US"},"openingHours":"Mo-Sa 08:00-17:00","areaServed":"Phoenix metropolitan area, Arizona"}
 </script>"""
     main = f"""<main id="main">
-  <section class="hero">
-    <div class="wrap">
-      <p class="eyebrow">Phoenix metro · Since 2003</p>
-      <h1>Pest control in Phoenix</h1>
-      <p class="lede">Your home is one of your most important investments. Greenleaf has protected Arizona families for 23 years with custom plans and family-friendly, eco-safe methods. Local, state-licensed technicians. A 100% satisfaction guarantee.</p>
+  <section class="stage">
+    <div class="stage-copy">
+      <p class="kicker">Phoenix metro · Since 2003</p>
+      <h1>Pest control for Phoenix homes.</h1>
+      <p>Same-day service if you call before noon. In-house, state-licensed technicians. Family-friendly methods and a 100% satisfaction guarantee.</p>
       <div class="actions">
-        <a class="btn btn-primary" href="{TEL}">Call {PHONE}</a>
-        <a class="btn btn-ghost" href="/contact.html">Request a visit</a>
-      </div>
-      <ul class="hero-facts">
-        <li>Same-day service if you call before noon</li>
-        <li>Re-treats between visits at no extra charge</li>
-        <li>License #8238</li>
-      </ul>
-    </div>
-  </section>
-  {photo("/images/desert-truck.jpg", "Greenleaf Toyota Tacoma on a desert road, branded for pests, termites, and weeds", 1920, 1280, "The Tacoma is the truck. Pests, termites, and weeds on the tailgate. License #8238.")}
-  <section class="band">
-    <div class="wrap">
-      <div class="promise">
-        <article>
-          <h2>Same-day service</h2>
-          <p>Call before noon and Greenleaf will treat your home that same day.</p>
-        </article>
-        <article>
-          <h2>Satisfaction guaranteed</h2>
-          <p>Year-round protection. If a problem shows up between visits, the team returns at no additional charge.</p>
-        </article>
-        <article>
-          <h2>In-house technicians</h2>
-          <p>Inspections, treatments, and follow-ups stay with Greenleaf’s own licensed people. The work is not outsourced.</p>
-        </article>
+        <a class="btn btn-on-dark" href="{TEL}">Call {PHONE}</a>
+        <a class="btn btn-ghost-light" href="/contact.html">Request a visit</a>
       </div>
     </div>
+    <figure class="stage-photo">
+      <img src="/images/desert-truck.jpg" alt="Greenleaf Toyota Tacoma on a desert road, branded for pests, termites, and weeds" width="1920" height="1280">
+    </figure>
   </section>
+  <ul class="factbar">
+    <li><strong>Same day</strong><span>Call before noon</span></li>
+    <li><strong>Guaranteed</strong><span>Free re-treats between visits</span></li>
+    <li><strong>In-house</strong><span>Never subcontracted</span></li>
+    <li><strong>#8238</strong><span>Arizona license</span></li>
+  </ul>
   <section class="band">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Services</p>
-        <h2>Four services. One local team.</h2>
-        <p>Pest control, termites, rodents, and weeds. Weed control is part of the same company, so the yard and the house can be on one plan.</p>
+    <div class="wrap-wide">
+      <div class="section-head row">
+        <h2>Four services. One crew.</h2>
+        <a class="text-link" href="/services/">All services</a>
       </div>
-      <article class="service-row">
-        <img src="/images/spray-foundation.jpg" alt="Technician spraying the base of a stucco wall beside desert landscaping" width="1080" height="1350">
-        <div>
-          <h3>Pest control</h3>
-          <p>Scorpions, spiders, ants, roaches, and the rest of what the desert sends inside. Plans are built for the pest you actually have.</p>
-          <a class="text-link" href="/services/pest-control.html">Pest control in Arizona</a>
-        </div>
-      </article>
-      <article class="service-row">
-        <img src="/images/termite-trench.jpg" alt="Technician treating a trench along a home’s foundation" width="1080" height="1350">
-        <div>
-          <h3>Termite control</h3>
-          <p>Treatment, renewals, warranty programs, and wood-destroying insect reports. Liquid treatment is the method Greenleaf uses in this area.</p>
-          <a class="text-link" href="/services/termite-control.html">Termite control in Phoenix</a>
-        </div>
-      </article>
-      <article class="service-row">
-        <img src="/images/tech-walk.jpg" alt="Greenleaf technician walking a side yard with a hand sprayer" width="1080" height="1350">
-        <div>
-          <h3>Rodent control</h3>
-          <p>Rats and mice damage wiring, food, and the feeling of being home. Service covers inspection, baiting and trapping, and a satisfaction guarantee.</p>
-          <a class="text-link" href="/services/rodent-control.html">Rodent control in Phoenix</a>
-        </div>
-      </article>
-      <article class="service-row">
-        <img src="/images/weed-spreader.jpg" alt="Technician spreading treatment around desert plants and rock" width="1080" height="1350">
-        <div>
-          <h3>Weed control</h3>
-          <p>Pre-emergent and post-emergent treatment on a six-month cycle, including the rock areas that make up most Arizona yards.</p>
-          <a class="text-link" href="/services/weed-control.html">Weed control in Phoenix</a>
-        </div>
-      </article>
+      <div class="svc-grid">
+        <a class="svc" href="/services/pest-control.html">
+          <img src="/images/spray-foundation.jpg" alt="Technician spraying the base of a stucco wall beside desert landscaping" width="1080" height="1350">
+          <span><strong>Pest control</strong><small>Scorpions, spiders, ants, roaches.</small></span>
+        </a>
+        <a class="svc" href="/services/termite-control.html">
+          <img src="/images/termite-trench.jpg" alt="Technician treating a trench along a home’s foundation" width="1080" height="1350">
+          <span><strong>Termite control</strong><small>Liquid treatment, warranty, WDI reports.</small></span>
+        </a>
+        <a class="svc" href="/services/rodent-control.html">
+          <img src="/images/tech-walk.jpg" alt="Greenleaf technician walking a side yard with a hand sprayer" width="1080" height="1350">
+          <span><strong>Rodent control</strong><small>Inspection, stations, and follow-up.</small></span>
+        </a>
+        <a class="svc" href="/services/weed-control.html">
+          <img src="/images/weed-spreader.jpg" alt="Technician spreading treatment around desert plants and rock" width="1080" height="1350">
+          <span><strong>Weed control</strong><small>Rock yards, every six months.</small></span>
+        </a>
+      </div>
     </div>
   </section>
-  <section class="band">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">A visit</p>
-        <h2>What happens when a technician arrives</h2>
-      </div>
+  <section class="visit">
+    <div class="wrap-wide">
+      <h2>What a visit looks like</h2>
       <ol class="steps">
-        <li><strong>Arrival</strong><p>A branded vehicle, with a 30- or 60-minute call ahead if you ask for one.</p></li>
-        <li><strong>Inspection</strong><p>Interior and exterior as needed: activity, entry points, and conditions that invite pests.</p></li>
-        <li><strong>Exterior</strong><p>Power sprayers, insecticides, and the other tools the property actually needs.</p></li>
-        <li><strong>Interior</strong><p>Insecticides and monitoring stations where they belong, not a one-size spray.</p></li>
-        <li><strong>Recap</strong><p>Recommendations and a clear account of what was done before the technician leaves.</p></li>
+        <li><strong>Arrival</strong><p>A branded truck. A 30- or 60-minute call ahead if you ask for one.</p></li>
+        <li><strong>Inspection</strong><p>Inside and out: activity, entry points, and what is inviting pests.</p></li>
+        <li><strong>Exterior</strong><p>Power sprayers and the tools the property actually needs.</p></li>
+        <li><strong>Interior</strong><p>Insecticides and monitoring stations where they belong.</p></li>
+        <li><strong>Recap</strong><p>What was done, and what to change, before the technician leaves.</p></li>
       </ol>
     </div>
   </section>
-  {photo("/images/tacoma-desert.jpg", "Greenleaf Toyota Tacoma parked on open desert ground under a gray sky", 1920, 1280, "Same truck, from the front.")}
+  <section class="closer">
+    <figure>
+      <img src="/images/tacoma-desert.jpg" alt="Greenleaf Toyota Tacoma parked on open desert ground under a gray sky" width="1920" height="1280">
+    </figure>
+    <div class="closer-copy">
+      <p class="kicker">The Greenleaf Tacoma</p>
+      <h2>Call before noon. We can be there today.</h2>
+      <p>Pests, termites, and weeds on one truck. License #8238. {ADDRESS}.</p>
+      <div class="actions">
+        <a class="btn btn-on-dark" href="{TEL}">Call {PHONE}</a>
+        <a class="btn btn-ghost-light" href="/offers.html">Current offers</a>
+      </div>
+    </div>
+  </section>
   <section class="band">
-    <div class="wrap">
+    <div class="wrap-wide">
       <div class="section-head">
-        <p class="eyebrow">On the job</p>
-        <h2>Real work, shown at the photo’s own shape</h2>
-        <p>These are Greenleaf job photos. Portraits stay 4:5. Wide shots stay wide. Nothing is cropped into a square.</p>
+        <h2>On the job</h2>
       </div>
       <div class="photo-row">
         <figure>
           <img src="/images/garage-treatment.jpg" alt="Technician spraying along a garage door at a tile-roof home" width="1080" height="1350">
-          <figcaption>Exterior treatment at the garage.</figcaption>
+          <figcaption>Garage perimeter</figcaption>
         </figure>
         <figure>
           <img src="/images/paver-spray.jpg" alt="Technician spraying shrubs along a paver walkway" width="1080" height="1350">
-          <figcaption>Perimeter work on a paved walk.</figcaption>
+          <figcaption>Walkway and shrubs</figcaption>
         </figure>
         <figure>
           <img src="/images/bougainvillea.jpg" alt="Technician spraying a bougainvillea beside rock landscaping" width="1080" height="1350">
-          <figcaption>Plant and rock areas, treated together.</figcaption>
+          <figcaption>Rock and plant beds</figcaption>
         </figure>
       </div>
     </div>
   </section>
-  <section class="band">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow">Reviews</p>
-        <h2>What customers wrote</h2>
-        <p>The current site publishes a 4.8 Google rating from 18,092 reviews. These quotes are from that site. <a href="https://maps.google.com/maps?cid=334778117748219441">Read them on Google</a>.</p>
+  <section class="band band-tight">
+    <div class="wrap-wide review-layout">
+      <div class="rating">
+        <p class="rating-num">4.8</p>
+        <p>From 18,092 Google reviews, as published on the current site.</p>
+        <a class="text-link" href="https://maps.google.com/maps?cid=334778117748219441">Read them on Google</a>
       </div>
       <div class="reviews">
         <blockquote class="review"><p>“Technician was very courteous and friendly. Hope to get him again! Great job!!”</p><footer>Jeff Jacobi · Mesa office</footer></blockquote>
@@ -324,7 +302,6 @@ def home():
   <section class="band">
     <div class="wrap">
       <div class="section-head">
-        <p class="eyebrow">Service area</p>
         <h2>Maricopa County since 2003</h2>
         <p>Greenleaf serves the Phoenix metro, including the communities below. <a href="/areas.html">See the full list</a>.</p>
       </div>
@@ -338,23 +315,20 @@ def home():
   <section class="band">
     <div class="wrap">
       <div class="section-head">
-        <p class="eyebrow">Questions</p>
         <h2>Straight answers</h2>
       </div>
       {faq_block(HOME_FAQ)}
       <p style="margin-top:20px"><a class="text-link" href="/faq.html">All frequently asked questions</a></p>
     </div>
   </section>
-  <section class="band">
-    <div class="wrap">
-      <div class="cta">
-        <p class="eyebrow" style="color:#c5d7a4">Through December 31, 2026</p>
-        <h2>Current offers are on the site, not invented here</h2>
-        <p>50% off the first pest invoice. A free same-day termite quote. 20% off the first weed treatment. Military and veteran pricing is listed with the rest.</p>
-        <div class="actions">
-          <a class="btn btn-on-dark" href="/offers.html">See special offers</a>
-          <a class="btn btn-ghost-light" href="{TEL}">Call {PHONE}</a>
-        </div>
+  <section class="closer closer-end">
+    <div class="closer-copy">
+      <p class="kicker">Through December 31, 2026</p>
+      <h2>50% off the first pest invoice.</h2>
+      <p>Plus a free same-day termite quote, 20% off the first weed treatment, and military pricing. License #8238.</p>
+      <div class="actions">
+        <a class="btn btn-on-dark" href="/offers.html">See the offers</a>
+        <a class="btn btn-ghost-light" href="{TEL}">Call {PHONE}</a>
       </div>
     </div>
   </section>
@@ -368,46 +342,28 @@ def services_index():
   <header class="page-intro">
     <div class="wrap">
       {crumbs([("/services/", "Services")])}
-      <p class="eyebrow">Services</p>
-      <h1>Our services</h1>
-      <p class="lede">Relief from the pest and weed problems that take over a house. Greenleaf’s licensed team handles pests, termites, rodents, and weeds across the Phoenix metro.</p>
+      <h1>Pest, termite, rodent, and weed control.</h1>
+      <p class="lede">One licensed crew for the house and the yard. Same-day visits if you call before noon.</p>
     </div>
   </header>
-  {photo("/images/equipment-spray.jpg", "Technician spraying beside pool equipment and organ-pipe cactus", 1080, 1350)}
-  <section class="band">
-    <div class="wrap">
-      <article class="service-row">
+  <section class="band band-tight">
+    <div class="wrap-wide svc-grid">
+      <a class="svc" href="/services/pest-control.html">
         <img src="/images/spray-foundation.jpg" alt="Technician spraying a foundation wall" width="1080" height="1350">
-        <div>
-          <h2>Pest control</h2>
-          <p>Scorpions, spiders, ants, roaches, and more, so the house stays a place you want to be in. First pest invoice is 50% off through December 31, 2026.</p>
-          <a class="text-link" href="/services/pest-control.html">Read pest control</a>
-        </div>
-      </article>
-      <article class="service-row">
+        <span><strong>Pest control</strong><small>50% off the first invoice through December 31, 2026.</small></span>
+      </a>
+      <a class="svc" href="/services/termite-control.html">
         <img src="/images/termite-trench.jpg" alt="Termite trench treatment along stucco" width="1080" height="1350">
-        <div>
-          <h2>Termite treatments</h2>
-          <p>Termites put the structure at risk. Greenleaf stops the damage with liquid treatment, renewals, and a warranty you can actually use.</p>
-          <a class="text-link" href="/services/termite-control.html">Read termite control</a>
-        </div>
-      </article>
-      <article class="service-row">
+        <span><strong>Termite control</strong><small>Liquid treatment, renewals, and a warranty.</small></span>
+      </a>
+      <a class="svc" href="/services/weed-control.html">
         <img src="/images/bougainvillea.jpg" alt="Technician treating plants and rock" width="1080" height="1350">
-        <div>
-          <h2>Weed control</h2>
-          <p>Pre- and post-emergent treatment, including rock yards. 20% off the initial weed treatment invoice through December 31, 2026.</p>
-          <a class="text-link" href="/services/weed-control.html">Read weed control</a>
-        </div>
-      </article>
-      <article class="service-row">
+        <span><strong>Weed control</strong><small>20% off the first weed invoice through December 31, 2026.</small></span>
+      </a>
+      <a class="svc" href="/services/rodent-control.html">
         <img src="/images/tech-walk.jpg" alt="Technician with a hand sprayer on a garden path" width="1080" height="1350">
-        <div>
-          <h2>Rodent control</h2>
-          <p>Rodents chew wiring, contaminate food, and make a house feel unsafe. Inspection, baiting, trapping, and a guarantee.</p>
-          <a class="text-link" href="/services/rodent-control.html">Read rodent control</a>
-        </div>
-      </article>
+        <span><strong>Rodent control</strong><small>Inspection, baiting, trapping, and a guarantee.</small></span>
+      </a>
     </div>
   </section>
 </main>"""
@@ -416,10 +372,10 @@ def services_index():
 
 def service(rel, current, title, description, h1, eyebrow, lede, image, alt, sections_html, faqs):
     main = f"""<main id="main">
-  <header class="page-intro">
-    <div class="wrap">
+  <header class="intro-split">
+    <div class="intro-copy">
       {crumbs([("/services/", "Services"), ("", h1)])}
-      <p class="eyebrow">{eyebrow}</p>
+      <p class="kicker on-light">{eyebrow}</p>
       <h1>{h1}</h1>
       <p class="lede">{lede}</p>
       <div class="actions">
@@ -427,8 +383,10 @@ def service(rel, current, title, description, h1, eyebrow, lede, image, alt, sec
         <a class="btn btn-ghost" href="/contact.html">Request this service</a>
       </div>
     </div>
+    <figure class="intro-photo">
+      <img src="{image}" alt="{alt}" width="1080" height="1350">
+    </figure>
   </header>
-  {photo(image, alt, 1080, 1350)}
   <section class="band">
     <div class="wrap prose">
       {sections_html}
@@ -445,20 +403,19 @@ def about():
   <header class="page-intro">
     <div class="wrap">
       {crumbs([("", "About")])}
-      <p class="eyebrow">Since 2003</p>
-      <h1>Locally owned pest control in Arizona</h1>
-      <p class="lede">Greenleaf Pest Control serves homeowners and businesses across Arizona. The standard is simple: effective work, honesty, consistency, and care for the people who live with the result.</p>
+      <h1>Locally owned in Arizona since 2003.</h1>
+      <p class="lede">Effective work, honesty, and care for the people who live with the result. Homeowners and businesses across the Phoenix metro.</p>
     </div>
   </header>
-  {photo("/images/fleet-sunset.jpg", "Greenleaf technicians gathered by a row of branded trucks at sunset", 1920, 1080, "The in-house team and trucks. Photo from the Greenleaf trucks-and-team set.")}
+  <figure class="plate"><img src="/images/fleet-sunset.jpg" alt="Greenleaf technicians gathered by a row of branded trucks at sunset" width="1920" height="1080"></figure>
   <section class="band">
     <div class="wrap split">
       <div class="copy prose">
         <h2>Built for desert pests</h2>
         <p>Arizona pests are not generic, and the treatments are not either. Scorpions, termites, weeds, and bed bugs all behave differently in this climate. The team treats the pest in front of them.</p>
-        <p>Greenleaf is locally owned. The North Phoenix office is at {ADDRESS}. Customers are also served through the Surprise and Mesa offices named on published reviews. This mockup does not add street addresses the current site does not list.</p>
+        <p>Greenleaf is locally owned. The North Phoenix office is at {ADDRESS}. Published reviews also name Surprise and Mesa offices. Those locations have no street address on the current site.</p>
       </div>
-      <img src="/images/tech-walk.jpg" alt="Technician in a Greenleaf shirt walking a landscaped path" width="1080" height="1350" style="border-radius:12px">
+      <img class="portrait" src="/images/tech-walk.jpg" alt="Technician in a Greenleaf shirt walking a landscaped path" width="1080" height="1350">
     </div>
   </section>
   <section class="band">
@@ -506,12 +463,11 @@ def areas():
   <header class="page-intro">
     <div class="wrap">
       {crumbs([("", "Service areas")])}
-      <p class="eyebrow">Maricopa County</p>
-      <h1>Areas we serve around Phoenix</h1>
-      <p class="lede">Greenleaf has provided pest control in Maricopa County since 2003. The communities below are the ones named on the current site.</p>
+      <h1>Where we work around Phoenix.</h1>
+      <p class="lede">Pest control in Maricopa County since 2003. These are the communities named on the current site.</p>
     </div>
   </header>
-  {photo("/images/desert-pool.jpg", "Desert hillside home with a pool, saguaros, and a treatment hose on the patio", 1800, 1350, "A recent job photo from the Phoenix metro, December 2026.")}
+  <figure class="plate"><img src="/images/desert-pool.jpg" alt="Desert hillside home with a pool, saguaros, and a treatment hose on the patio" width="1800" height="1350"></figure>
   <section class="band">
     <div class="wrap city-groups">
       {col("Surprise and the West Valley", SURPRISE)}
@@ -535,7 +491,6 @@ def contact():
   <header class="page-intro">
     <div class="wrap">
       {crumbs([("", "Contact")])}
-      <p class="eyebrow">Contact</p>
       <h1>How can we help you today?</h1>
       <p class="lede">Questions, or a visit to schedule: call {PHONE}, or use the form. If you need someone today, call before noon. This mockup does not send the form anywhere.</p>
     </div>
@@ -601,9 +556,8 @@ def offers():
   <header class="page-intro">
     <div class="wrap">
       {crumbs([("", "Special offers")])}
-      <p class="eyebrow">Through December 31, 2026</p>
-      <h1>Current special offers</h1>
-      <p class="lede">Want pests gone and a lower first invoice? These are the offers published on greenleafpc.com. This mockup does not add any of its own.</p>
+      <h1>Offers through December 31, 2026.</h1>
+      <p class="lede">The offers currently published on greenleafpc.com. License #8238.</p>
       <div class="actions"><a class="btn btn-primary" href="{TEL}">Call {PHONE}</a></div>
     </div>
   </header>
@@ -642,9 +596,8 @@ def faq():
   <header class="page-intro">
     <div class="wrap">
       {crumbs([("/about.html", "About"), ("", "FAQ")])}
-      <p class="eyebrow">FAQ</p>
-      <h1>Frequently asked questions</h1>
-      <p class="lede">Answers from Greenleaf’s published FAQ and service pages, written as normal text so a person or an answer engine can read them.</p>
+      <h1>Questions customers actually ask.</h1>
+      <p class="lede">Answers from Greenleaf’s published FAQ and service pages.</p>
     </div>
   </header>
   <section class="band">
